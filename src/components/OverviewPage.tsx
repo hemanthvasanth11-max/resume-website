@@ -59,7 +59,7 @@ export function OverviewPage({ profile, onNavigate }: OverviewPageProps) {
         <div className="lg:col-span-5">
           <div className="relative h-[380px] sm:h-[440px] lg:h-full lg:min-h-[460px] rounded-xl overflow-hidden bg-[#EAEBE7] border border-[#E2E3DF]">
             <SafeImage
-              src="/assets/aistudio/image_42e3f784.png"
+              src="./assets/aistudio/image_42e3f784.png"
               alt={`Portrait of ${profile.name}`}
               fallbackLabel={profile.name}
               className="w-full h-full object-cover object-top"

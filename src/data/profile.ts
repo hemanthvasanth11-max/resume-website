@@ -138,7 +138,7 @@ export const DEFAULT_PROFILE: ProfileData = {
   website: 'hemanthvasanth.dev',
   github: 'github.com/hemanthvasanth11-max',
   linkedin: 'linkedin.com/in/hemanthvasanth-hemanthvasanth-a2802a346',
-  portraitUrl: '/assets/aistudio/image_42e3f784.png',
+  portraitUrl: './assets/aistudio/image_42e3f784.png',
   cgpaLabel: '8.1',
   degreeShort: 'B.E. Computer Science',
   graduationYear: '2024',

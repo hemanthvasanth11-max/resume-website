@@ -7,7 +7,7 @@ interface BioDataPageProps {
   onPrint: () => void;
 }
 
-const PORTRAIT_IMAGE = '/assets/aistudio/image_42e3f784.png';
+const PORTRAIT_IMAGE = './assets/aistudio/image_42e3f784.png';
 const REGISTER_NUMBER = '4PM24CS057';
 const PERMANENT_ADDRESS = `uddada Odeya Nivasa,
 Near Chowdamma Temple,
