@@ -1,0 +1,6 @@
+{
+  "name": "Hemanth Vasanth — Resume & Bio-Data",
+  "description": "A multi-page editorial resume, formal bio-data sheet, project archive, and contact dossier with live editing, filtering, JSON export, and print-ready PDF views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
